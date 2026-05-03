@@ -1,0 +1,6 @@
+0 Hello
+1 Help
+2 I Love You
+3 No
+4 Okey
+5 Thank You
